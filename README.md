@@ -136,6 +136,12 @@ Mon ambition : contribuer activement à l'émergence d'un écosystème tech afri
 ## 📊 GitHub Stats
 
 <div align="center">
+  <a href="https://git-wrapped.com/2026/ClichyMercury"><img src="https://git-wrapped.com/api/github/wrapped-card?username=ClichyMercury&theme=0" alt="@ClichyMercury's GitHub Wrapped 2026" width="700" /></a>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ClichyMercury&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ClichyMercury&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </div>
