@@ -62,17 +62,44 @@ La suite finance pour l'UEMOA.
 
 ---
 
-## Projets sélectionnés
+## Projets à voir en ligne
 
 | Projet | Ce que c'est | Stack |
 |---|---|---|
 | [**Jèko Business**](https://apps.apple.com/ci/app/jeko-business/id6741108181) | App marchand : encaisser le mobile money avec un seul QR code | Flutter |
-| **SIGAPE-OH** | Service public numérique de l'eau (DGRE) : demandes d'autorisation en ligne et back-office | SvelteKit, Laravel |
-| **Ma Cantine** | Commande et livraison de déjeuners au bureau : apps client et livreur, espace restaurateur, back-office | Flutter, Fastify |
-| [**TransfertCM**](https://transfertcm.miaba.africa) | Recharge de crédit et de forfaits au Cameroun, avec un mode cabine pour les agents | Flutter, AdonisJS |
-| [**Yamo**](https://yamo.pro) | Application de rencontres sérieuses en Côte d'Ivoire | React Native, Supabase |
-| [**Les Entreprises G&N**](https://lesentreprisesgn.com) | Boutique en ligne, avec MonBilan pour gérer l'activité même hors connexion | SvelteKit, Supabase |
-| [**AgriPilote**](https://agripilote.vercel.app/admin/dashboard) | Gestion des missions de drones agricoles | SvelteKit |
+| [**Jèko**](https://jeko.africa) | Site de la solution de paiement pour les commerçants | SvelteKit |
+| [**TransfertCM**](https://transfertcm.miaba.africa) | Recharge de crédit et de forfaits au Cameroun, avec un mode cabine pour les agents | Flutter, SvelteKit, AdonisJS |
+| [**Yamo**](https://yamo.pro) | Rencontres sérieuses en Côte d'Ivoire, sur le web et sur mobile | React Native, Supabase |
+| [**Ma Cantine**](https://www.macantine.food) | Commande et livraison de déjeuners au bureau : site, apps client et livreur, espace restaurateur | Next.js, Flutter, Fastify |
+| [**Les Entreprises G&N**](https://www.lesentreprisesgn.com) | Boutique en ligne d'un producteur de gari et de tapioca | SvelteKit, Supabase |
+| [**StediiHome**](https://stediihome.com) | Emploi domestique : mise en relation entre travailleurs et employeurs | Next.js, Flutter |
+| [**Forage**](https://forage-frontend.vercel.app) | Mise en relation pour les travaux de forage au Cameroun | SvelteKit, AdonisJS, PostgreSQL |
+| [**La Ruelle**](https://laruelleweb.vercel.app) | Publicité dans les taxis d'Abidjan, avec simulateur de campagne et carte | SvelteKit |
+| [**MIABA Group**](https://miaba.africa) | Chauffeur privé et location de véhicules, avec réservation | SvelteKit |
+| [**Décor de Rêve**](https://decor-de-reve-frontsite.vercel.app) | Boutique de décoration et de bouquets à Abidjan | SvelteKit, Laravel |
+
+**Sites vitrines et institutionnels**
+
+- [APCI](https://www.apci.ci) : anciens parlementaires de Côte d'Ivoire
+- [AEDCI](https://www.aedci.org) : exploitants de drones civils
+- [Volontariat Médical](https://volontariat-medical-ci.vercel.app) : association de santé
+- [Mamadou Koné](https://mamadouk.wharpe.com) : site officiel
+- [Cropsky](https://cropsky.org) : expertise drone
+- [DIAB Consulting](https://diaby-consulting.vercel.app) : conseil
+- [AVP PROD](https://avp-prod-phi.vercel.app) : portfolio d'un monteur vidéo
+- [WHARPE](https://wharpe.com) : ma structure
+
+## Code public
+
+| Dépôt | Ce que c'est | Stack |
+|---|---|---|
+| [**herycia**](https://github.com/ClichyMercury/herycia) | Composer ses tenues sur un mannequin virtuel, avec un score d'harmonie des couleurs | Flutter, Riverpod, Drift |
+| [**recipe-master**](https://github.com/ClichyMercury/recipe-master) | Gestion de recettes, avec filtres et favoris | SvelteKit |
+| [**vidalossa**](https://github.com/ClichyMercury/vidalossa) | Boutique en ligne mobile, avec paiement Flutterwave | Flutter, Firebase |
+| [**ai-agent-cote-ivoire**](https://github.com/ClichyMercury/ai-agent-cote-ivoire) | Agent IA pour les démarches administratives en Côte d'Ivoire | TypeScript, OpenAI |
+| [**todo_list_project**](https://github.com/ClichyMercury/todo_list_project) | API REST de gestion de tâches | Python, Flask |
+
+D'autres projets ne sont pas ouverts au public, comme **SIGAPE-OH** (service public de l'eau, DGRE) et **AgriPilote** (missions de drones agricoles).
 
 Tous les projets : [gsdot.dev/projets](https://gsdot.dev/projets) · Les coulisses techniques : [gsdot.dev/etudes-de-cas](https://gsdot.dev/etudes-de-cas)
 
@@ -84,8 +111,6 @@ Des pull requests envoyées à des projets d'autres développeurs : 10 PR, 8 fus
 
 - [**orberus**](https://github.com/Tz-dev0/orberus) : outil macOS qui choisit le bon compte Claude Code ou Codex selon le dossier. 8 PR, 6 fusionnées.
 - [**oraimo-island-mac**](https://github.com/mooosmad/oraimo-island-mac) : app de barre des menus qui affiche la batterie des écouteurs Oraimo. 2 PR, 2 fusionnées.
-
-Un dépôt public à moi : [**ai-agent-cote-ivoire**](https://github.com/ClichyMercury/ai-agent-cote-ivoire), un agent IA en TypeScript pour les démarches administratives en Côte d'Ivoire.
 
 ---
 
