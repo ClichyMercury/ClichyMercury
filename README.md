@@ -93,6 +93,7 @@ La suite finance pour l'UEMOA.
 
 | Dépôt | Ce que c'est | Stack |
 |---|---|---|
+| [**herycia**](https://github.com/ClichyMercury/herycia) | Composer ses tenues sur un mannequin, avec un score et des conseils de couleurs. Captures dans le dépôt | Flutter, Riverpod, Drift |
 | [**recipe-master**](https://github.com/ClichyMercury/recipe-master) | Gestion de recettes, avec filtres et favoris | SvelteKit |
 | [**vidalossa**](https://github.com/ClichyMercury/vidalossa) | Boutique en ligne mobile, avec paiement Flutterwave | Flutter, Firebase |
 | [**ai-agent-cote-ivoire**](https://github.com/ClichyMercury/ai-agent-cote-ivoire) | Agent IA pour les démarches administratives en Côte d'Ivoire | TypeScript, OpenAI |
