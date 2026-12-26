@@ -96,7 +96,6 @@ La suite finance pour l'UEMOA.
 | [**herycia**](https://github.com/ClichyMercury/herycia) | Composer ses tenues sur un mannequin, avec un score et des conseils de couleurs. Captures dans le dépôt | Flutter, Riverpod, Drift |
 | [**recipe-master**](https://github.com/ClichyMercury/recipe-master) | Gestion de recettes, avec filtres et favoris | SvelteKit |
 | [**vidalossa**](https://github.com/ClichyMercury/vidalossa) | Boutique en ligne mobile, avec paiement Flutterwave | Flutter, Firebase |
-| [**ai-agent-cote-ivoire**](https://github.com/ClichyMercury/ai-agent-cote-ivoire) | Agent IA pour les démarches administratives en Côte d'Ivoire | TypeScript, OpenAI |
 | [**todo_list_project**](https://github.com/ClichyMercury/todo_list_project) | API REST de gestion de tâches | Python, Flask |
 
 D'autres projets ne sont pas ouverts au public, comme **SIGAPE-OH** (service public de l'eau, DGRE) et **AgriPilote** (missions de drones agricoles).
