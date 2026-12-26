@@ -47,6 +47,7 @@ Une suite de cybersécurité où chaque outil a un rôle.
 |---|---|---|
 | [**Vallorum**](https://impervious.gsdot.dev/app.html) | Bloque les robots en direct devant un site ou une API | Go, SQLite, Flutter |
 | [**Nubium**](https://impervious.gsdot.dev/scanner.html) | Le même moteur, sans serveur à gérer, pour les apps créées avec Lovable, Bolt ou Tempo | Go, Docker |
+| [**Scan CI**](https://impervious.gsdot.dev/scan-ci.html) | Cherche les failles, les dépendances vulnérables et les secrets oubliés à chaque pull request | Semgrep, Trivy, Gitleaks, Docker |
 | [**Indicium**](https://impervious.gsdot.dev/artex.html) | Audit après attaque : lit les journaux et en tire un rapport de preuves | Python, Sigma, YARA |
 | [**Invictum**](https://impervious.gsdot.dev/invictum.html) | Protège contre les arnaques au mobile money | Kotlin, Swift, Go |
 
