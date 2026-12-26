@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header dynamique -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Gaël%20Sassan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Expert%20•%20Tech%20Architect%20•%20Founder&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Gaël%20Sassan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Front-End%20Lead%20•%20Flutter%20•%20SvelteKit%20•%20API&descAlignY=58&descSize=16" width="100%"/>
 
 </div>
 
@@ -17,123 +17,133 @@
   <a href="https://github.com/ClichyMercury">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://gs-dot-dev.vercel.app">
+  <a href="https://gsdot.dev">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 👋 Qui suis-je ?
+## Qui suis-je ?
 
-Je suis **Gaël Sassan**, développeur Flutter senior et **Front-End Tech Lead** basé à **Abidjan, Côte d'Ivoire**, avec **6+ ans d'expérience** et **65+ projets livrés** à travers des secteurs aussi variés que la fintech, la santé, l'agriculture, la civic tech et la gestion publique.
+Je suis **Gaël Sassan**, développeur logiciel basé à **Abidjan, Côte d'Ivoire**, et **Lead Front-End chez Jèko**. Depuis plus de 6 ans, je construis des applications mobiles, des plateformes web et les API derrière : **90+ projets livrés** dans la fintech, la santé, l'e-commerce, l'agriculture et le service public.
 
-Je dirige actuellement les développements front-end chez **Jèko**, et j'opère en parallèle ma propre structure, **WHARPE Corp.**, à travers laquelle je collabore avec des startups, ONG, institutions et entreprises en Afrique et à l'international.
+En parallèle, je développe mes propres produits et je travaille avec des startups, des institutions et des entreprises en Côte d'Ivoire et en Afrique, en freelance et avec ma structure **WHARPE Corp.**
 
-> *"Construire des solutions robustes, maintenables et à fort impact — une app à la fois."*
+Disponible pour des missions : [gsdot.dev/contact](https://gsdot.dev/contact) · [Mon CV](https://gsdot.dev/cv)
 
 ---
 
-## 🏗️ Stack & Expertise
+## Mes produits
 
-### 📱 Mobile (Expert)
+### [Kawaida](https://kawaida.gsdot.dev)
+Fidélité, avis et quiz pour les restaurants d'Abidjan. Le client approche son téléphone d'un tag NFC ou scanne un QR code : une page web s'ouvre, sans application à installer. Le restaurateur suit tout depuis son espace.
+`SvelteKit` `TypeScript` `Laravel` `Redis`
+
+### [Impervious](https://impervious.gsdot.dev)
+Une suite de cybersécurité où chaque outil a un rôle.
+
+| Outil | Rôle | Stack |
+|---|---|---|
+| [**Vallorum**](https://impervious.gsdot.dev/app.html) | Bloque les robots en direct devant un site ou une API | Go, SQLite, Flutter |
+| [**Nubium**](https://impervious.gsdot.dev/scanner.html) | Le même moteur, sans serveur à gérer, pour les apps créées avec Lovable, Bolt ou Tempo | Go, Docker |
+| [**Indicium**](https://impervious.gsdot.dev/artex.html) | Audit après attaque : lit les journaux et en tire un rapport de preuves | Python, Sigma, YARA |
+| [**Invictum**](https://impervious.gsdot.dev/invictum.html) | Protège contre les arnaques au mobile money | Kotlin, Swift, Go |
+
+### [Fintrumites](https://fintrumites.gsdot.dev)
+La suite finance pour l'UEMOA.
+
+| Outil | Rôle | Stack |
+|---|---|---|
+| [**Vigie**](https://vigie.fintrumites.gsdot.dev) | Conformité LBC/FT : surveillance des opérations, listes de sanctions, déclarations | Python, SQLite, Flutter |
+| [**FinSim**](https://finsim.fintrumites.gsdot.dev) | Apprendre le trading avec de l'argent fictif et de vrais prix crypto | Kotlin Multiplatform, Compose, Ktor, PostgreSQL |
+| **Flair** | L'actualité des marchés expliquée en français par une IA | Python, Claude, Flutter |
+
+---
+
+## Projets sélectionnés
+
+| Projet | Ce que c'est | Stack |
+|---|---|---|
+| [**Jèko Business**](https://apps.apple.com/ci/app/jeko-business/id6741108181) | App marchand : encaisser le mobile money avec un seul QR code | Flutter |
+| **SIGAPE-OH** | Service public numérique de l'eau (DGRE) : demandes d'autorisation en ligne et back-office | SvelteKit, Laravel |
+| **Ma Cantine** | Commande et livraison de déjeuners au bureau : apps client et livreur, espace restaurateur, back-office | Flutter, Fastify |
+| [**TransfertCM**](https://transfertcm.miaba.africa) | Recharge de crédit et de forfaits au Cameroun, avec un mode cabine pour les agents | Flutter, AdonisJS |
+| [**Yamo**](https://yamo.pro) | Application de rencontres sérieuses en Côte d'Ivoire | React Native, Supabase |
+| [**Les Entreprises G&N**](https://lesentreprisesgn.com) | Boutique en ligne, avec MonBilan pour gérer l'activité même hors connexion | SvelteKit, Supabase |
+| [**AgriPilote**](https://agripilote.vercel.app/admin/dashboard) | Gestion des missions de drones agricoles | SvelteKit |
+
+Tous les projets : [gsdot.dev/projets](https://gsdot.dev/projets) · Les coulisses techniques : [gsdot.dev/etudes-de-cas](https://gsdot.dev/etudes-de-cas)
+
+---
+
+## Open source
+
+Des pull requests envoyées à des projets d'autres développeurs : 10 PR, 8 fusionnées.
+
+- [**orberus**](https://github.com/Tz-dev0/orberus) : outil macOS qui choisit le bon compte Claude Code ou Codex selon le dossier. 8 PR, 6 fusionnées.
+- [**oraimo-island-mac**](https://github.com/mooosmad/oraimo-island-mac) : app de barre des menus qui affiche la batterie des écouteurs Oraimo. 2 PR, 2 fusionnées.
+
+Un dépôt public à moi : [**ai-agent-cote-ivoire**](https://github.com/ClichyMercury/ai-agent-cote-ivoire), un agent IA en TypeScript pour les démarches administratives en Côte d'Ivoire.
+
+---
+
+## Stack
+
+**Mobile**
+
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![BLoC](https://img.shields.io/badge/BLoC_/_Provider-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-222222?style=flat-square)
+![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-- Flutter (Expert) — Clean Architecture, BLoC / Provider, tests, animations avancées
-- Déploiement iOS (TestFlight, App Store) & Android (Play Store)
-- Intégrations complexes : cartes, géolocalisation, notifications, auth multifacteur
+**Web**
 
-### 🌐 Front-End Web
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### ⚙️ Backend & APIs
+**Backend**
+
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![AdonisJS](https://img.shields.io/badge/AdonisJS-5A45FF?style=flat-square&logo=adonisjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![REST](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white)
 
-### 🤖 Mobile Natif (en progression)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+**Données et infra**
 
-### 🛠️ Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-### 🗄️ Données
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
 
 ---
 
-## 🌍 Domaines d'intervention
+## Parcours
 
-| Secteur | Exemples de projets |
-|---|---|
-| 💳 **Fintech / Paiement** | EdoPay, MetaChange, Jèko |
-| 🏥 **Santé & Télémédecine** | Mon Médecin CI, Telemedan, PLUSS CI |
-| 🌾 **AgriTech** | AgriPilote (Investiv Group) — drones & réservation |
-| 🏛️ **Civic Tech** | Civis-Alerte (alertes citoyennes Grand Abidjan), Civis Admin |
-| 📚 **EdTech** | Application de gestion des absences scolaires |
-| 🔧 **Industrie & Services** | Plateforme de forage & prospection minière |
+| Période | Poste | Entreprise |
+|---|---|---|
+| Oct. 2025 - Aujourd'hui | **Lead Front-End** | Jèko |
+| Juil. 2025 - Aujourd'hui | Responsable maintenance (freelance) | TransfertCI |
+| Mai 2025 - Aujourd'hui | Membre du personnel ingénieur | Neuractif initiatives |
+| 2023 - Aujourd'hui | Consultant informatique (freelance) | Gouvernement de Côte d'Ivoire |
+| Mars 2020 - Aujourd'hui | Développeur mobile Flutter et API backend | Freelance |
 
----
-
-## 🚀 Projets Notables
-
-### 🔴 Civis-Alerte
-Application mobile de signalement citoyen géolocalisé pour le Grand Abidjan. Marqueurs animés, cache intelligent, authentification multi-couche (dont une interface déguisée). Déployé sur TestFlight.
-
-### 🌾 AgriPilote — Investiv Group
-Plateforme de réservation de services agricoles par drone. Architecture 3 niveaux : Admin / Client / Télépilote. Refonte complète après retour du board.
-
-### 🏥 Mon Médecin CI
-Plateforme de mise en relation patients–médecins–cliniques en Côte d'Ivoire. Documentation complète, pitch guide, intégration Flutter.
-
-### 📊 [Galaxy Stream](https://github.com/ClichyMercury/galaxy-stream)
-Application Flutter (iOS & Android) connectée à une API films & séries. Interface soignée, navigation fluide.
-
-### ✅ [MATURUS](https://github.com/ClichyMercury/maturus)
-Application de gestion de tâches axée sur la simplicité UX.
-
-### 🤖 [AI Agent — Démarches CI](https://github.com/ClichyMercury/ai-agent-cote-ivoire)
-Agent IA TypeScript pour accompagner les citoyens ivoiriens dans leurs démarches administratives. NLP, contexte local, automatisation des parcours.
+Avant : Adjemin, Bridge Bank Group, Talentium Recrutement, Edopay, Softskills. Le détail est sur [gsdot.dev/a-propos](https://gsdot.dev/a-propos).
 
 ---
 
-## 💼 Expérience Professionnelle
-
-**Front-End Lead — Jèko** *(en poste)*
-Pilotage des développements front-end, architecture Flutter, coordination technique.
-
-**Fondateur & Lead Developer — WHARPE Corp.**
-Structure de développement logiciel à travers laquelle je prends en charge des projets clients à forte exigence technique : spécifications fonctionnelles, prototypage, développement, livraison.
-
-**Freelance — 65+ projets livrés**
-Startups, ONG, institutions gouvernementales et entreprises privées. Côte d'Ivoire & international.
-
----
-
-## 🧠 Vision
-
-Je construis des systèmes **fiables, scalables, sécurisés et utiles à grande échelle**.
-
-Mon ambition : contribuer activement à l'émergence d'un écosystème tech africain solide — des solutions qui répondent à de vrais problèmes locaux, avec des standards internationaux.
-
----
-
-## 📊 GitHub Stats
+## Statistiques GitHub
 
 <div align="center">
   <a href="https://git-wrapped.com/2026/ClichyMercury"><img src="https://git-wrapped.com/api/github/wrapped-card?username=ClichyMercury&theme=0" alt="@ClichyMercury's GitHub Wrapped 2026" width="700" /></a>
