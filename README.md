@@ -171,7 +171,7 @@ Avant : Adjemin, Bridge Bank Group, Talentium Recrutement, Edopay, Softskills. L
 ## Statistiques GitHub
 
 <div align="center">
-  <a href="https://git-wrapped.com/2026/ClichyMercury"><img src="https://git-wrapped.com/api/github/wrapped-card?username=ClichyMercury&theme=0" alt="@ClichyMercury's GitHub Wrapped 2026" width="700" /></a>
+  <a href="https://git-wrapped.com/2027/ClichyMercury"><img src="https://git-wrapped.com/api/github/wrapped-card?username=ClichyMercury&theme=0" alt="@ClichyMercury's GitHub Wrapped 2027" width="700" /></a>
 </div>
 
 <br/>
